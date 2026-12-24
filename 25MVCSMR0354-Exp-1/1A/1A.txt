@@ -1,0 +1,25 @@
+mkdir -p ~/os-lab/s1
+cd ~/os-lab/s1
+pwd
+mkdir notes backup
+cd notes
+pwd
+cd ..
+ls
+cd /
+pwd
+cd ~/os-lab/s1
+touch notes/a.txt
+printf "Linux\nShell\nOS\n" > notes/a.txt
+cp notes/a.txt backup/a.txt
+mv notes/a.txt notes/report.txt
+ls -l notes backup
+cat notes/report.txt
+mkdir empty
+rmdir empty
+rm -i backup/a.txt
+man ls
+more notes/report.txt
+cat notes/report.txt
+head -n 2 notes/report.txt
+tail -n 1 notes/report.txt
